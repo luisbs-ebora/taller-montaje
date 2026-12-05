@@ -155,3 +155,18 @@ a.enlace-anim .ic { background: var(--naranja, #ff6a3d); font-size: 15px; }
 .av-monitor.imagen .av-monitor-pantalla { background: linear-gradient(135deg, #2b62b8, #6aa5ff); color: #fff; font-size: 13px; }
 .av-monitor.texto .av-monitor-pantalla { color: #f2f2f2; font-size: 10px; }
 @media (max-width: 960px) { .av-monitor { width: 110px; } }
+
+/* Práctica «Cablea el equipo» */
+.cb-lista { display: grid; gap: 8px; }
+.cb-cable { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: center; padding: 8px 10px; border: 2px solid var(--linea); border-radius: 12px; background: var(--superficie); }
+.cb-cable.cogido { border-color: var(--azul); box-shadow: 0 0 0 3px var(--azul-2); }
+.cb-cable.puesto { background: var(--bien-2); border-color: var(--bien); }
+.cb-cable b { display: block; font-size: 15.5px; line-height: 1.25; }
+.cb-cable small { color: var(--tinta-2); font-size: 13.5px; }
+.cb-muestra { width: 12px; height: 34px; border-radius: 6px; border: 1.5px solid var(--tinta); }
+.cb-mini { padding: 6px 12px; font-size: 14.5px; }
+.cb-forzar { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+.cb-pasa { margin: 12px 0 0; padding: 12px 14px; border-radius: 12px; border: 2px solid var(--tinta); background: var(--ambar-2); font-weight: 600; }
+.cb-pasa.bien { background: var(--bien-2); border-color: var(--bien); }
+.cb-pasa.averia { background: var(--mal-2); border-color: var(--mal); }
+.cb-solucion { margin: 4px 0 14px; padding-left: 20px; display: grid; gap: 4px; font-size: 15.5px; }

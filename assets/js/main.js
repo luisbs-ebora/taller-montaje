@@ -11,6 +11,7 @@ import { vistaAveria } from './vistas/averia.js';
 import { vistaMedir } from './vistas/medir.js';
 import { vistaExamen34 } from './vistas/examen34.js';
 import { crearLateral } from './lateral.js';
+import { vistaCablea } from './vistas/cablea.js';
 
 const main = document.getElementById('contenido');
 let actual = null;
@@ -35,6 +36,8 @@ const RUTAS = [
   [/^lecciones$/, () => vistaLecciones()],
   [/^practicas$/, () => vistaPracticas()],
   [/^tema3\/practica$/, () => vistaAveria()],
+  // Solo queda «Cablea y repara»; las direcciones de las dos prácticas sueltas llevan a ella.
+  [/^tema3\/(cablea|repara|cablea-y-repara)$/, () => vistaCablea('completa')],
   [/^tema3\/reto\/(\d{1,5})$/, m => vistaAveria(Number(m[1]))],
   [/^tema4\/practica$/, () => vistaMedir()],
   [/^tema3\/examen$/, () => vistaExamen34()],
